@@ -1,0 +1,15 @@
+{"id": "rag_001", "query": "如何重置密码？", "expected_chunks": ["chunk_reset_001"], "expected_answer_contains": ["重置密码", "账户设置"], "category": "account"}
+{"id": "rag_002", "query": "注册账号需要哪些信息？", "expected_chunks": ["chunk_register_001", "chunk_register_002"], "expected_answer_contains": ["注册", "邮箱", "手机号", "验证"], "category": "account"}
+{"id": "rag_003", "query": "如何绑定和更换手机号？", "expected_chunks": ["chunk_bind_phone_001"], "expected_answer_contains": ["绑定", "手机号", "验证码", "安全设置"], "category": "account"}
+{"id": "rag_004", "query": "产品的自动续费功能怎么开启？", "expected_chunks": ["chunk_auto_renew_001"], "expected_answer_contains": ["自动续费", "订阅", "开启", "支付方式"], "category": "product"}
+{"id": "rag_005", "query": "高级版和企业版有什么区别？", "expected_chunks": ["chunk_plan_compare_001", "chunk_plan_compare_002"], "expected_answer_contains": ["高级版", "企业版", "功能对比", "价格"], "category": "product"}
+{"id": "rag_006", "query": "API 接口的调用频率限制是多少？", "expected_chunks": ["chunk_api_limit_001"], "expected_answer_contains": ["API", "频率限制", "QPS", "配额"], "category": "product"}
+{"id": "rag_007", "query": "上传文件时报错“文件格式不支持”怎么办？", "expected_chunks": ["chunk_upload_error_001", "chunk_supported_format_001"], "expected_answer_contains": ["文件格式", "不支持", "支持", "格式列表", "转换"], "category": "troubleshooting"}
+{"id": "rag_008", "query": "系统提示“网络连接超时”如何解决？", "expected_chunks": ["chunk_network_timeout_001"], "expected_answer_contains": ["网络", "超时", "检查", "防火墙", "代理"], "category": "troubleshooting"}
+{"id": "rag_009", "query": "登录时一直提示验证码错误是什么原因？", "expected_chunks": ["chunk_captcha_error_001"], "expected_answer_contains": ["验证码", "错误", "刷新", "浏览器缓存", "大小写"], "category": "troubleshooting"}
+{"id": "rag_010", "query": "如何查看和下载电子发票？", "expected_chunks": ["chunk_invoice_001", "chunk_invoice_002"], "expected_answer_contains": ["发票", "下载", "账单", "税号", "电子发票"], "category": "billing"}
+{"id": "rag_011", "query": "账单扣费异常怎么申请退款？", "expected_chunks": ["chunk_refund_001", "chunk_refund_policy_001"], "expected_answer_contains": ["退款", "账单", "申请", "7天", "客服"], "category": "billing"}
+{"id": "rag_012", "query": "发货后多久能收到商品？", "expected_chunks": ["chunk_shipping_time_001"], "expected_answer_contains": ["发货", "物流", "时效", "快递", "送达时间"], "category": "shipping"}
+{"id": "rag_013", "query": "如何查询物流单号和跟踪包裹？", "expected_chunks": ["chunk_tracking_001"], "expected_answer_contains": ["物流单号", "查询", "跟踪", "快递", "物流信息"], "category": "shipping"}
+{"id": "rag_014", "query": "退货流程是什么？需要满足什么条件？", "expected_chunks": ["chunk_return_policy_001", "chunk_return_flow_001"], "expected_answer_contains": ["退货", "条件", "7天无理由", "包装完整", "流程"], "category": "returns"}
+{"id": "rag_015", "query": "退货运费由谁承担？退款多久到账？", "expected_chunks": ["chunk_return_shipping_001", "chunk_refund_timeline_001"], "expected_answer_contains": ["运费", "承担", "退款", "到账时间", "3-5个工作日"], "category": "returns"}

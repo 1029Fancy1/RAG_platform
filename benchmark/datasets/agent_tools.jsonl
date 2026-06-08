@@ -1,0 +1,15 @@
+{"id": "agent_001", "query": "帮我查一下订单 ORD-20240001 的状态", "expected_intent": "order_lookup", "expected_tool": "get_order_status", "expected_tool_args": {"order_id": "ORD-20240001"}, "category": "order_lookup"}
+{"id": "agent_002", "query": "订单 ORD-20240315 什么时候能到货？", "expected_intent": "order_lookup", "expected_tool": "get_order_status", "expected_tool_args": {"order_id": "ORD-20240315"}, "category": "order_lookup"}
+{"id": "agent_003", "query": "查询我最近的一个订单", "expected_intent": "order_lookup", "expected_tool": "list_recent_orders", "expected_tool_args": {"limit": 1}, "category": "order_lookup"}
+{"id": "agent_004", "query": "我要提交一个工单，打印机无法正常工作", "expected_intent": "ticket_create", "expected_tool": "create_ticket", "expected_tool_args": {"title": "打印机故障", "description": "打印机无法正常工作"}, "category": "ticket_create"}
+{"id": "agent_005", "query": "帮我创建一个技术支持工单，关于系统登录失败的问题", "expected_intent": "ticket_create", "expected_tool": "create_ticket", "expected_tool_args": {"title": "系统登录失败", "description": "技术支持工单-登录问题"}, "category": "ticket_create"}
+{"id": "agent_006", "query": "我要报修，空调不制冷了", "expected_intent": "ticket_create", "expected_tool": "create_ticket", "expected_tool_args": {"title": "空调报修", "description": "空调不制冷"}, "category": "ticket_create"}
+{"id": "agent_007", "query": "查看工单 TK-20240088 的处理进度", "expected_intent": "ticket_lookup", "expected_tool": "get_ticket_status", "expected_tool_args": {"ticket_id": "TK-20240088"}, "category": "ticket_lookup"}
+{"id": "agent_008", "query": "我的工单 TK-20240102 处理完了吗？", "expected_intent": "ticket_lookup", "expected_tool": "get_ticket_status", "expected_tool_args": {"ticket_id": "TK-20240102"}, "category": "ticket_lookup"}
+{"id": "agent_009", "query": "列出我提交的所有待处理工单", "expected_intent": "ticket_lookup", "expected_tool": "list_my_tickets", "expected_tool_args": {"status": "pending"}, "category": "ticket_lookup"}
+{"id": "agent_010", "query": "你们的退款政策是什么？", "expected_intent": "knowledge_qa", "expected_tool": "rag_search", "expected_tool_args": {"query": "退款政策"}, "category": "knowledge_qa"}
+{"id": "agent_011", "query": "如何给团队添加新成员？", "expected_intent": "knowledge_qa", "expected_tool": "rag_search", "expected_tool_args": {"query": "添加团队成员"}, "category": "knowledge_qa"}
+{"id": "agent_012", "query": "系统维护时间一般是什么时候？", "expected_intent": "knowledge_qa", "expected_tool": "rag_search", "expected_tool_args": {"query": "系统维护时间"}, "category": "knowledge_qa"}
+{"id": "agent_013", "query": "今天天气怎么样？", "expected_intent": "fallback", "expected_tool": "none", "expected_tool_args": {}, "category": "fallback"}
+{"id": "agent_014", "query": "帮我写一首诗", "expected_intent": "fallback", "expected_tool": "none", "expected_tool_args": {}, "category": "fallback"}
+{"id": "agent_015", "query": "推荐一部好看的电影", "expected_intent": "fallback", "expected_tool": "none", "expected_tool_args": {}, "category": "fallback"}

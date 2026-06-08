@@ -1,0 +1,70 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+venv/
+.venv/
+
+# Node
+node_modules/
+dist/
+.cache/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Database
+*.db
+*.sqlite3
+postgres_data/
+
+# Chroma
+chroma_data/
+
+# Uploads
+uploads/
+!uploads/.gitkeep
+
+# Project planning docs (not for public repo)
+plan.md
+结构.md
+problem.md
+
+# Docker
+.docker/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Coverage
+htmlcov/
+.coverage
+.coverage.*
+.pytest_cache/
+
+# Logs
+*.log
+logs/
+
+# Benchmark outputs
+benchmark/results/*
+!benchmark/results/.gitkeep
+benchmark/reports/*
+!benchmark/reports/.gitkeep
+
+# Alembic
+backend/alembic/versions/*.pyc
