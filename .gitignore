@@ -38,11 +38,6 @@ chroma_data/
 uploads/
 !uploads/.gitkeep
 
-# Project planning docs (not for public repo)
-plan.md
-结构.md
-problem.md
-
 # Docker
 .docker/
 
